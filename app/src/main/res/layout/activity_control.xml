@@ -1,0 +1,174 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/decabot_bg"
+    android:padding="16dp"
+    tools:context=".ControlActivity">
+
+    <!-- Top Bar: Title & Connection Status & Gear Settings -->
+    <TextView
+        android:id="@+id/tvControlTitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:fontFamily="sans-serif-black"
+        android:text="DECABOT CONTROL"
+        android:textColor="@color/decabot_neon_blue"
+        android:textSize="18sp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <ImageButton
+        android:id="@+id/btnControlGear"
+        android:layout_width="40dp"
+        android:layout_height="40dp"
+        android:layout_marginEnd="12dp"
+        android:background="?attr/selectableItemBackgroundBorderless"
+        android:contentDescription="Personalizar Controles"
+        android:src="@android:drawable/ic_menu_manage"
+        app:layout_constraintEnd_toStartOf="@id/tvControlStatus"
+        app:layout_constraintTop_toTopOf="parent"
+        app:tint="@color/decabot_neon_blue" />
+
+    <TextView
+        android:id="@+id/tvControlStatus"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Desconectado"
+        android:textColor="@color/decabot_danger"
+        android:textSize="12sp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <!-- Speed Control Section -->
+    <LinearLayout
+        android:id="@+id/layoutSpeed"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:background="@drawable/bg_futuristic_card"
+        android:orientation="vertical"
+        android:padding="10dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/tvControlTitle">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Controle de Velocidade"
+                android:textColor="@color/decabot_text_primary"
+                android:textSize="13sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/tvSpeedValue"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="100"
+                android:textColor="@color/decabot_neon_blue"
+                android:textSize="13sp"
+                android:textStyle="bold" />
+        </LinearLayout>
+
+        <SeekBar
+            android:id="@+id/seekBarControlSpeed"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:max="255"
+            android:progress="100" />
+    </LinearLayout>
+
+    <!-- Main Directional & Buzzer Control Layout (FrameLayout for custom positions) -->
+    <FrameLayout
+        android:id="@+id/layoutControls"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:layout_marginTop="8dp"
+        android:layout_marginBottom="4dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/layoutSpeed">
+
+        <!-- Forward Button -->
+        <Button
+            android:id="@+id/btnForward"
+            android:layout_width="110dp"
+            android:layout_height="75dp"
+            android:background="@drawable/bg_neon_button"
+            android:text="@string/cmd_forward"
+            android:textColor="@color/decabot_text_primary"
+            android:textStyle="bold" />
+
+        <!-- Left Button -->
+        <Button
+            android:id="@+id/btnLeft"
+            android:layout_width="110dp"
+            android:layout_height="75dp"
+            android:background="@drawable/bg_neon_button"
+            android:text="@string/cmd_left"
+            android:textColor="@color/decabot_text_primary"
+            android:textStyle="bold" />
+
+        <!-- Stop Button (Center - Red) -->
+        <Button
+            android:id="@+id/btnStop"
+            android:layout_width="100dp"
+            android:layout_height="80dp"
+            android:backgroundTint="@color/decabot_danger"
+            android:insetTop="0dp"
+            android:insetBottom="0dp"
+            android:text="@string/cmd_stop"
+            android:textColor="@color/decabot_text_primary"
+            android:textSize="15sp"
+            android:textStyle="bold" />
+
+        <!-- Right Button -->
+        <Button
+            android:id="@+id/btnRight"
+            android:layout_width="110dp"
+            android:layout_height="75dp"
+            android:background="@drawable/bg_neon_button"
+            android:text="@string/cmd_right"
+            android:textColor="@color/decabot_text_primary"
+            android:textStyle="bold" />
+
+        <!-- Backward Button -->
+        <Button
+            android:id="@+id/btnBackward"
+            android:layout_width="110dp"
+            android:layout_height="75dp"
+            android:background="@drawable/bg_neon_button"
+            android:text="@string/cmd_backward"
+            android:textColor="@color/decabot_text_primary"
+            android:textStyle="bold" />
+
+        <!-- Buzzer Button -->
+        <Button
+            android:id="@+id/btnBuzzer"
+            android:layout_width="100dp"
+            android:layout_height="75dp"
+            android:backgroundTint="@color/decabot_purple"
+            android:insetTop="0dp"
+            android:insetBottom="0dp"
+            android:text="@string/cmd_buzzer"
+            android:textColor="@color/decabot_text_primary"
+            android:textSize="13sp"
+            android:textStyle="bold"
+            app:strokeColor="@color/decabot_neon_blue"
+            app:strokeWidth="1.5dp" />
+
+    </FrameLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

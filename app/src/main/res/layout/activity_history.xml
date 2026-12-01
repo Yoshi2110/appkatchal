@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/decabot_bg"
+    android:orientation="vertical"
+    android:padding="20dp"
+    tools:context=".HistoryActivity">
+
+    <!-- Header -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical">
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:fontFamily="sans-serif-black"
+            android:text="HISTÓRICO DE CONEXÕES"
+            android:textColor="@color/decabot_neon_blue"
+            android:textSize="22sp" />
+
+        <Button
+            android:id="@+id/btnClearHistory"
+            android:layout_width="wrap_content"
+            android:layout_height="38dp"
+            android:backgroundTint="@color/decabot_card_bg"
+            android:insetTop="0dp"
+            android:insetBottom="0dp"
+            android:text="Limpar Histórico"
+            android:textColor="@color/decabot_text_primary"
+            android:textSize="12sp"
+            app:strokeColor="@color/decabot_danger"
+            app:strokeWidth="1dp"
+            xmlns:app="http://schemas.android.com/apk/res-auto" />
+    </LinearLayout>
+
+    <!-- Logs Container -->
+    <ListView
+        android:id="@+id/listViewLogs"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_marginTop="16dp"
+        android:layout_weight="1"
+        android:background="@drawable/bg_futuristic_card"
+        android:divider="@color/decabot_card_stroke"
+        android:dividerHeight="1dp"
+        android:padding="12dp" />
+
+    <Button
+        android:id="@+id/btnBackHistory"
+        android:layout_width="match_parent"
+        android:layout_height="45dp"
+        android:layout_marginTop="12dp"
+        android:backgroundTint="@color/decabot_purple"
+        android:text="Voltar"
+        android:textColor="@color/decabot_text_primary"
+        android:textSize="14sp"
+        android:textStyle="bold" />
+
+</LinearLayout>

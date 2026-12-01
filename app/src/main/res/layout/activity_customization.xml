@@ -1,0 +1,174 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/decabot_bg"
+    android:padding="16dp"
+    tools:context=".CustomizationActivity">
+
+    <!-- Top Bar Title -->
+    <TextView
+        android:id="@+id/tvCustomTitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:fontFamily="sans-serif-black"
+        android:text="PERSONALIZAR CONTROLES"
+        android:textColor="@color/decabot_neon_blue"
+        android:textSize="18sp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Arraste os botões para a posição desejada"
+        android:textColor="@color/decabot_text_secondary"
+        android:textSize="12sp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <!-- Bottom Action Bar -->
+    <LinearLayout
+        android:id="@+id/layoutBottomBar"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:background="@drawable/bg_futuristic_card"
+        android:orientation="horizontal"
+        android:padding="8dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent">
+
+        <Button
+            android:id="@+id/btnRestoreDefault"
+            android:layout_width="0dp"
+            android:layout_height="40dp"
+            android:layout_marginEnd="8dp"
+            android:layout_weight="1"
+            android:backgroundTint="@color/decabot_card_bg"
+            android:insetTop="0dp"
+            android:insetBottom="0dp"
+            android:text="Restaurar Padrão"
+            android:textColor="@color/decabot_text_primary"
+            android:textSize="13sp"
+            app:strokeColor="@color/decabot_danger"
+            app:strokeWidth="1dp" />
+
+        <Button
+            android:id="@+id/btnCancelCustom"
+            android:layout_width="0dp"
+            android:layout_height="40dp"
+            android:layout_marginStart="4dp"
+            android:layout_marginEnd="4dp"
+            android:layout_weight="1"
+            android:backgroundTint="@color/decabot_card_bg"
+            android:insetTop="0dp"
+            android:insetBottom="0dp"
+            android:text="Voltar"
+            android:textColor="@color/decabot_text_primary"
+            android:textSize="13sp"
+            app:strokeColor="@color/decabot_card_stroke"
+            app:strokeWidth="1dp" />
+
+        <Button
+            android:id="@+id/btnSaveCustom"
+            android:layout_width="0dp"
+            android:layout_height="40dp"
+            android:layout_marginStart="8dp"
+            android:layout_weight="1"
+            android:backgroundTint="@color/decabot_purple"
+            android:insetTop="0dp"
+            android:insetBottom="0dp"
+            android:text="Salvar Alterações"
+            android:textColor="@color/decabot_text_primary"
+            android:textSize="13sp"
+            android:textStyle="bold" />
+    </LinearLayout>
+
+    <!-- Free-positioning container for the 6 control buttons -->
+    <FrameLayout
+        android:id="@+id/layoutCustomContainer"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:layout_marginTop="8dp"
+        android:layout_marginBottom="8dp"
+        app:layout_constraintBottom_toTopOf="@id/layoutBottomBar"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/tvCustomTitle">
+
+        <!-- Forward Button -->
+        <Button
+            android:id="@+id/btnCustomForward"
+            android:layout_width="110dp"
+            android:layout_height="75dp"
+            android:background="@drawable/bg_neon_button"
+            android:text="@string/cmd_forward"
+            android:textColor="@color/decabot_text_primary"
+            android:textStyle="bold" />
+
+        <!-- Left Button -->
+        <Button
+            android:id="@+id/btnCustomLeft"
+            android:layout_width="110dp"
+            android:layout_height="75dp"
+            android:background="@drawable/bg_neon_button"
+            android:text="@string/cmd_left"
+            android:textColor="@color/decabot_text_primary"
+            android:textStyle="bold" />
+
+        <!-- Stop Button -->
+        <Button
+            android:id="@+id/btnCustomStop"
+            android:layout_width="100dp"
+            android:layout_height="80dp"
+            android:backgroundTint="@color/decabot_danger"
+            android:insetTop="0dp"
+            android:insetBottom="0dp"
+            android:text="@string/cmd_stop"
+            android:textColor="@color/decabot_text_primary"
+            android:textSize="15sp"
+            android:textStyle="bold" />
+
+        <!-- Right Button -->
+        <Button
+            android:id="@+id/btnCustomRight"
+            android:layout_width="110dp"
+            android:layout_height="75dp"
+            android:background="@drawable/bg_neon_button"
+            android:text="@string/cmd_right"
+            android:textColor="@color/decabot_text_primary"
+            android:textStyle="bold" />
+
+        <!-- Backward Button -->
+        <Button
+            android:id="@+id/btnCustomBackward"
+            android:layout_width="110dp"
+            android:layout_height="75dp"
+            android:background="@drawable/bg_neon_button"
+            android:text="@string/cmd_backward"
+            android:textColor="@color/decabot_text_primary"
+            android:textStyle="bold" />
+
+        <!-- Buzzer Button -->
+        <Button
+            android:id="@+id/btnCustomBuzzer"
+            android:layout_width="100dp"
+            android:layout_height="75dp"
+            android:backgroundTint="@color/decabot_purple"
+            android:insetTop="0dp"
+            android:insetBottom="0dp"
+            android:text="@string/cmd_buzzer"
+            android:textColor="@color/decabot_text_primary"
+            android:textSize="13sp"
+            android:textStyle="bold"
+            app:strokeColor="@color/decabot_neon_blue"
+            app:strokeWidth="1.5dp" />
+
+    </FrameLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

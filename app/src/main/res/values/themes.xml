@@ -1,0 +1,13 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.AppKatchal" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="colorPrimary">@color/decabot_purple</item>
+        <item name="colorPrimaryVariant">@color/decabot_purple_dark</item>
+        <item name="colorSecondary">@color/decabot_neon_blue</item>
+        <item name="android:windowBackground">@color/decabot_bg</item>
+        <item name="android:statusBarColor">@color/decabot_bg</item>
+        <item name="android:navigationBarColor">@color/decabot_bg</item>
+    </style>
+
+    <style name="Theme.AppKatchal" parent="Base.Theme.AppKatchal" />
+</resources>

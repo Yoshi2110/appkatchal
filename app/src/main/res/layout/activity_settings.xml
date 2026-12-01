@@ -1,0 +1,158 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/decabot_bg"
+    android:orientation="vertical"
+    android:padding="24dp">
+
+    <!-- Header -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center_horizontal"
+        android:layout_marginTop="16dp"
+        android:fontFamily="sans-serif-black"
+        android:text="@string/title_settings"
+        android:textColor="@color/decabot_neon_blue"
+        android:textSize="28sp" />
+
+    <!-- Max Speed Setting Card -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="24dp"
+        android:background="@drawable/bg_futuristic_card"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/lbl_max_speed"
+            android:textColor="@color/decabot_text_primary"
+            android:textSize="16sp"
+            android:textStyle="bold" />
+
+        <SeekBar
+            android:id="@+id/seekBarMaxSpeed"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:max="255"
+            android:progress="100" />
+
+        <TextView
+            android:id="@+id/tvMaxSpeedValue"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="end"
+            android:layout_marginTop="4dp"
+            android:text="100 / 255"
+            android:textColor="@color/decabot_neon_blue"
+            android:textSize="14sp" />
+    </LinearLayout>
+
+    <!-- Command Customization Card -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:background="@drawable/bg_futuristic_card"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Bluetooth Command Protocol"
+            android:textColor="@color/decabot_text_primary"
+            android:textSize="16sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:text="Configure characters sent to ESP32"
+            android:textColor="@color/decabot_text_secondary"
+            android:textSize="12sp" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:orientation="horizontal">
+
+            <EditText
+                android:id="@+id/etCmdForward"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:hint="Forward"
+                android:inputType="text"
+                android:textColor="@color/decabot_text_primary"
+                android:textColorHint="@color/decabot_text_secondary" />
+
+            <EditText
+                android:id="@+id/etCmdBackward"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:hint="Backward"
+                android:inputType="text"
+                android:textColor="@color/decabot_text_primary"
+                android:textColorHint="@color/decabot_text_secondary" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:orientation="horizontal">
+
+            <EditText
+                android:id="@+id/etCmdLeft"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:hint="Left"
+                android:inputType="text"
+                android:textColor="@color/decabot_text_primary"
+                android:textColorHint="@color/decabot_text_secondary" />
+
+            <EditText
+                android:id="@+id/etCmdRight"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:hint="Right"
+                android:inputType="text"
+                android:textColor="@color/decabot_text_primary"
+                android:textColorHint="@color/decabot_text_secondary" />
+
+            <EditText
+                android:id="@+id/etCmdStop"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:hint="Stop"
+                android:inputType="text"
+                android:textColor="@color/decabot_text_primary"
+                android:textColorHint="@color/decabot_text_secondary" />
+        </LinearLayout>
+    </LinearLayout>
+
+    <Button
+        android:id="@+id/btnSaveSettings"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:layout_marginTop="24dp"
+        android:background="@drawable/bg_neon_button"
+        android:text="@string/btn_save"
+        android:textColor="@color/decabot_text_primary"
+        android:textStyle="bold" />
+
+</LinearLayout>

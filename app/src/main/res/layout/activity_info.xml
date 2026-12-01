@@ -1,0 +1,168 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/decabot_bg"
+    android:padding="20dp"
+    tools:context=".InfoActivity">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <!-- Title -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:fontFamily="sans-serif-black"
+            android:text="INFORMAÇÕES E CONFIGURAÇÕES"
+            android:textColor="@color/decabot_neon_blue"
+            android:textSize="22sp" />
+
+        <!-- Section A -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:background="@drawable/bg_futuristic_card"
+            android:orientation="vertical"
+            android:padding="14dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="A. Informações do Robô"
+                android:textColor="@color/decabot_neon_blue"
+                android:textSize="16sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="6dp"
+                android:text="• Dispositivo: DecaBot\n• Placa: ESP32-C3 Super Mini\n• Atuadores: 2x Servomotores MG90S\n• Comunicação: Bluetooth Low Energy (BLE)"
+                android:textColor="@color/decabot_text_primary"
+                android:textSize="13sp" />
+        </LinearLayout>
+
+        <!-- Section B -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:background="@drawable/bg_futuristic_card"
+            android:orientation="vertical"
+            android:padding="14dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="B. Comunicação BLE e Protocolo"
+                android:textColor="@color/decabot_neon_blue"
+                android:textSize="16sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="6dp"
+                android:text="• Serviço BLE: Nordic UART Service\n• Service UUID: 6e400001-b5a3-f393-e0a9-e50e24dcca9e\n• Characteristic TX UUID: 6e400002-b5a3-f393-e0a9-e50e24dcca9e\n• Operação de Escrita: WRITE_TYPE_NO_RESPONSE\n• Formato: Strings convertidas em bytes UTF-8 (F, B, L, R, S, Z, V:xxx)"
+                android:textColor="@color/decabot_text_primary"
+                android:textSize="13sp" />
+        </LinearLayout>
+
+        <!-- Section C -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:background="@drawable/bg_futuristic_card"
+            android:orientation="vertical"
+            android:padding="14dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="C. Permissões e Compatibilidade"
+                android:textColor="@color/decabot_neon_blue"
+                android:textSize="16sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="6dp"
+                android:text="• Android 12+: BLUETOOTH_SCAN, BLUETOOTH_CONNECT\n• Versões Anteriores: ACCESS_FINE_LOCATION\n• Tratamento robusto de negação de permissões em tempo de execução."
+                android:textColor="@color/decabot_text_primary"
+                android:textSize="13sp" />
+        </LinearLayout>
+
+        <!-- Section D -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:background="@drawable/bg_futuristic_card"
+            android:orientation="vertical"
+            android:padding="14dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="D. Diagnóstico e Testes"
+                android:textColor="@color/decabot_neon_blue"
+                android:textSize="16sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/tvDiagnostics"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="6dp"
+                android:text="• Bluetooth Habilitado: Verificando…\n• Status da Conexão: Desconectado"
+                android:textColor="@color/decabot_text_primary"
+                android:textSize="13sp" />
+        </LinearLayout>
+
+        <!-- Section E -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:background="@drawable/bg_futuristic_card"
+            android:orientation="vertical"
+            android:padding="14dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="E. Informações do Projeto"
+                android:textColor="@color/decabot_neon_blue"
+                android:textSize="16sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="6dp"
+                android:text="• Objetivo: Controle remoto via BLE para o Desafio DecaBot.\n• Tecnologias: Java, Android SDK, Material 3, BLE GATT.\n• Desenvolvido para atender aos requisitos acadêmicos da professora."
+                android:textColor="@color/decabot_text_primary"
+                android:textSize="13sp" />
+        </LinearLayout>
+
+        <Button
+            android:id="@+id/btnBackInfo"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:layout_marginTop="16dp"
+            android:backgroundTint="@color/decabot_purple"
+            android:text="Voltar"
+            android:textColor="@color/decabot_text_primary"
+            android:textStyle="bold" />
+
+    </LinearLayout>
+
+</ScrollView>

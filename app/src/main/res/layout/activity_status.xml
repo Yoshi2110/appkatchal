@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/decabot_bg"
+    android:orientation="vertical"
+    android:padding="24dp"
+    tools:context=".StatusActivity">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center_horizontal"
+        android:layout_marginTop="16dp"
+        android:fontFamily="sans-serif-black"
+        android:text="@string/title_status"
+        android:textColor="@color/decabot_neon_blue"
+        android:textSize="28sp" />
+
+    <!-- Status Card -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="24dp"
+        android:background="@drawable/bg_futuristic_card"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <TextView
+            android:id="@+id/tvStatusConnection"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Bluetooth Connection: Disconnected"
+            android:textColor="@color/decabot_text_primary"
+            android:textSize="16sp" />
+
+        <TextView
+            android:id="@+id/tvStatusSpeed"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="Current Max Speed Limit: 100"
+            android:textColor="@color/decabot_text_secondary"
+            android:textSize="14sp" />
+
+        <TextView
+            android:id="@+id/tvStatusBattery"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="Robot Battery: N/A (ESP32 telemetry)"
+            android:textColor="@color/decabot_text_secondary"
+            android:textSize="14sp" />
+    </LinearLayout>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="24dp"
+        android:text="Command History Log"
+        android:textColor="@color/decabot_text_primary"
+        android:textSize="16sp"
+        android:textStyle="bold" />
+
+    <!-- Logs container -->
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_marginTop="12dp"
+        android:layout_weight="1"
+        android:background="@drawable/bg_futuristic_card"
+        android:padding="12dp">
+
+        <TextView
+            android:id="@+id/tvLogs"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:fontFamily="monospace"
+            android:text="No commands sent yet.\n"
+            android:textColor="@color/decabot_neon_blue"
+            android:textSize="13sp" />
+    </ScrollView>
+
+</LinearLayout>

@@ -1,0 +1,34 @@
+<resources>
+    <string name="app_name">DecaBot</string>
+    <string name="title_decabot">DECABOT</string>
+    <string name="subtitle_robot_controller">Controlador Robótico ESP32-C3</string>
+    <string name="btn_connect_robot">Conectar ao Robô</string>
+    <string name="btn_disconnect">Desconectar</string>
+    <string name="btn_control_panel">Painel de Controle</string>
+    <string name="btn_settings">Configurações</string>
+    <string name="btn_status">Status e Histórico</string>
+    <string name="status_disconnected">Desconectado</string>
+    <string name="status_connected">Conectado</string>
+    <string name="status_connecting">Conectando…</string>
+    <string name="status_scanning">Procurando dispositivos BLE…</string>
+
+    <!-- Control Strings -->
+    <string name="cmd_forward">FRENTE</string>
+    <string name="cmd_backward">RÉ</string>
+    <string name="cmd_left">ESQUERDA</string>
+    <string name="cmd_right">DIREITA</string>
+    <string name="cmd_stop">PARAR</string>
+    <string name="cmd_buzzer">BUZINA</string>
+    <string name="speed_label">Velocidade: </string>
+
+    <!-- Settings & Customization (compat) -->
+    <string name="title_settings">Configurações</string>
+    <string name="title_status">Status e Histórico</string>
+    <string name="title_customization">Personalizar Controles</string>
+    <string name="lbl_bluetooth_devices">Dispositivos BLE Próximos</string>
+    <string name="lbl_max_speed">Limite Máximo de Velocidade</string>
+    <string name="lbl_profile">Perfil de Controle</string>
+    <string name="profile_phone">Perfil Celular</string>
+    <string name="profile_tablet">Perfil Tablet</string>
+    <string name="btn_save">Salvar Alterações</string>
+</resources>

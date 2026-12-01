@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- DecaBot Futuristic Palette -->
+    <color name="decabot_bg">#0B0F19</color>
+    <color name="decabot_card_bg">#131B2E</color>
+    <color name="decabot_card_stroke">#1E293B</color>
+    <color name="decabot_purple">#9D4EDD</color>
+    <color name="decabot_purple_dark">#7B2CBF</color>
+    <color name="decabot_neon_blue">#00F0FF</color>
+    <color name="decabot_magenta">#FF007F</color>
+    <color name="decabot_text_primary">#FFFFFF</color>
+    <color name="decabot_text_secondary">#94A3B8</color>
+    <color name="decabot_success">#10B981</color>
+    <color name="decabot_danger">#EF4444</color>
+</resources>
